@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>چت ناشناس</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-state="searching">
+  <div class="app">
+    <div class="header">
+      <div class="brand">
+        <div class="radar">
+          <div class="ring"></div>
+          <div class="ring"></div>
+          <div class="dot"></div>
+        </div>
+        <span class="brand-name">چت ناشناس</span>
+      </div>
+      <span class="status-label" id="statusLabel">در حال جستجو…</span>
+    </div>
+
+    <div class="messages" id="messages">
+      <div class="system-line">در حال پیدا کردن یک غریبه برای گفتگو…</div>
+    </div>
+
+    <div class="typing-indicator" id="typingIndicator"></div>
+
+    <div class="composer">
+      <button class="skip-btn" id="skipBtn" title="پیدا کردن غریبه بعدی">بعدی</button>
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="پیامت رو بنویس…"
+        disabled
+        autocomplete="off"
+      />
+      <button class="icon-btn" id="sendBtn" disabled title="ارسال">➤</button>
+    </div>
+    <div class="footnote">هیچ پیامی ذخیره نمی‌شود. هویت هر دو طرف کاملاً ناشناس است.</div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
